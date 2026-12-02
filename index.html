@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123b5d">
+    <title>CivicVoice | Civic Issue Reporting Platform</title>
+    <link rel="stylesheet" href="style2345.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <a href="#home" class="logo">Civic<span>Voice.</span></a>
+
+    <nav class="nav-links">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#categories" data-i18n="navCategories">Categories</a>
+        <a href="#issues" data-i18n="navIssues">Issues</a>
+        <a href="#map" data-i18n="navMap">Heat Map</a>
+    </nav>
+
+    <div class="nav-actions">
+        <select id="languageSelect" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="ur">اردو</option>
+            <option value="pa">پنجابی</option>
+        </select>
+
+        <a href="login.html" class="login-btn" data-i18n="navLogin">Login</a>
+        <a href="#report" class="nav-btn" data-i18n="navReport">Report an Issue +</a>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag" data-i18n="heroTag">SMART CIVIC PLATFORM</span>
+
+        <h1 data-i18n="heroTitle">Report Civic Issues. Get Solutions.</h1>
+        <h2 data-i18n="heroSubtitle">Your Voice Can Make a Difference.</h2>
+
+        <p data-i18n="heroDescription">
+            Report civic problems, raise your concerns, and help build a safer, cleaner and better community.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#report" class="primary-btn" data-i18n="heroReport">Report an Issue</a>
+            <a href="#categories" class="secondary-btn" data-i18n="heroExplore">Explore Categories</a>
+        </div>
+
+        <div class="hero-trust">
+            <span data-i18n="trust1">✓ Easy Reporting</span>
+            <span data-i18n="trust2">✓ Community Support</span>
+            <span data-i18n="trust3">✓ Issue Tracking</span>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <div class="hero-icon">🏙️</div>
+        <h3 data-i18n="heroCardTitle">A Better City Starts Here</h3>
+        <p data-i18n="heroCardText">One report can help make your community better.</p>
+        <div class="card-line"></div>
+        <div class="card-bottom">
+            <span>CivicVoice</span>
+            <span data-i18n="communityFirst">● Community First</span>
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section class="stats">
+    <div class="stat-card">
+        <span>📋</span>
+        <h2 id="totalReports">0</h2>
+        <p data-i18n="totalReportsLabel">Total Reports</p>
+    </div>
+    <div class="stat-card">
+        <span>✅</span>
+        <h2 id="resolvedReports">0</h2>
+        <p data-i18n="resolved">Resolved Issues</p>
+    </div>
+    <div class="stat-card">
+        <span>🔄</span>
+        <h2 id="progressReports">0</h2>
+        <p data-i18n="progress">In Progress</p>
+    </div>
+    <div class="stat-card">
+        <span>⏳</span>
+        <h2 id="pendingReports">0</h2>
+        <p data-i18n="pending">Pending Reports</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="section-heading">
+        <span class="tag" data-i18n="aboutTag">ABOUT CIVICVOICE</span>
+        <h2 data-i18n="aboutTitle">Making Communities Safer and Better</h2>
+        <p data-i18n="aboutText">
+            CivicVoice is a community platform where citizens can report local problems, share concerns and follow the progress of their complaints.
+        </p>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <span>📢</span>
+            <h3 data-i18n="feature1Title">Easy Reporting</h3>
+            <p data-i18n="feature1Text">Report community problems in a few simple steps.</p>
+        </div>
+        <div class="feature-card">
+            <span>📍</span>
+            <h3 data-i18n="feature2Title">Location Based Reports</h3>
+            <p data-i18n="feature2Text">Identify the area where a problem exists.</p>
+        </div>
+        <div class="feature-card">
+            <span>📊</span>
+            <h3 data-i18n="feature3Title">Complaint Tracking</h3>
+            <p data-i18n="feature3Text">Follow the progress of your submitted reports.</p>
+        </div>
+        <div class="feature-card">
+            <span>🤝</span>
+            <h3 data-i18n="feature4Title">Community Support</h3>
+            <p data-i18n="feature4Text">Help bring attention to important local issues.</p>
+        </div>
+    </div>
+</section>
+
+<
+
+<!-- ISSUE CATEGORIES -->
+<section class="section categories-section" id="categories">
+
+    <div class="section-heading">
+        <span class="tag" data-i18n="categoryTag">REPORT ANY PROBLEM</span>
+        <h2 data-i18n="categoryTitle">What Issue Are You Facing?</h2>
+        <p data-i18n="categoryText">Choose a category to report your community problem.</p>
+    </div>
+
+    <div class="category-grid" style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+    ">
+
+        <!-- WOMEN SAFETY -->
+        <button type="button" class="category-card" data-category="Women Safety">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80"
+                 alt="Woman representing women's safety"
+                 loading="eager">
+            <h3 data-i18n="catWomen">Women Safety</h3>
+            <p data-i18n="catWomenText">Harassment and safety concerns</p>
+        </button>
+
+        <!-- POLICE & SECURITY -->
+        <button type="button" class="category-card" data-category="Police & Security">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1453873531674-2151bcd01707?auto=format&fit=crop&w=900&q=80"
+                 alt="Police and public security"
+                 loading="eager">
+            <h3 data-i18n="catPolice">Police & Security</h3>
+            <p data-i18n="catPoliceText">Theft and security complaints</p>
+        </button>
+
+        <!-- CYBER CRIME -->
+        <button type="button" class="category-card" data-category="Cyber Crime">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                 alt="Cyber crime and computer security"
+                 loading="eager">
+            <h3 data-i18n="catCyber">Cyber Crime</h3>
+            <p data-i18n="catCyberText">Online fraud and cyber harassment</p>
+        </button>
+
+        <!-- WATER & SANITATION -->
+        <button type="button" class="category-card" data-category="Water & Sanitation">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1527100673774-cce25eafaf7f?auto=format&fit=crop&w=900&q=80"
+                 alt="Water and sanitation"
+                 loading="eager">
+            <h3 data-i18n="catWater">Water & Sanitation</h3>
+            <p data-i18n="catWaterText">Water shortage and drainage</p>
+        </button>
+
+        <!-- ROADS & TRANSPORT -->
+        <button type="button" class="category-card" data-category="Roads & Transport">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=80"
+                 alt="City roads and traffic"
+                 loading="eager">
+            <h3 data-i18n="catRoads">Roads & Transport</h3>
+            <p data-i18n="catRoadsText">Damaged roads and traffic</p>
+        </button>
+
+        <!-- ELECTRICITY -->
+        <button type="button" class="category-card" data-category="Electricity">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=900&q=80"
+                 alt="Electricity transmission lines"
+                 loading="eager">
+            <h3 data-i18n="catElectricity">Electricity</h3>
+            <p data-i18n="catElectricityText">Power outages and faults</p>
+        </button>
+
+        <!-- STREET LIGHTS -->
+        <button type="button" class="category-card" data-category="Street Lights">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80"
+                 alt="Street lights at night"
+                 loading="eager">
+            <h3 data-i18n="catLights">Street Lights</h3>
+            <p data-i18n="catLightsText">Broken or missing lights</p>
+        </button>
+
+        <!-- ENVIRONMENT -->
+        <button type="button" class="category-card" data-category="Environment">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
+                 alt="Green forest and environment"
+                 loading="eager">
+            <h3 data-i18n="catEnvironment">Environment</h3>
+            <p data-i18n="catEnvironmentText">Pollution and garbage</p>
+        </button>
+
+        <!-- OTHER ISSUES -->
+        <button type="button" class="category-card" data-category="Other Issues">
+            <img class="category-image"
+                 src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+                 alt="City buildings and community"
+                 loading="eager">
+            <h3 data-i18n="catOther">Other Issues</h3>
+            <p data-i18n="catOtherText">Report any other problem</p>
+        </button>
+
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how-it-works">
+    <div class="section-heading">
+        <span class="tag" data-i18n="howTag">SIMPLE PROCESS</span>
+        <h2 data-i18n="howTitle">How CivicVoice Works</h2>
+        <p data-i18n="howText">Report, review and track your community complaints.</p>
+    </div>
+
+    <div class="steps">
+        <div class="step-card">
+            <span>01</span>
+            <h3 data-i18n="step1Title">Report a Problem</h3>
+            <p data-i18n="step1Text">Submit your issue with details and location.</p>
+        </div>
+        <div class="step-card">
+            <span>02</span>
+            <h3 data-i18n="step2Title">Review the Report</h3>
+            <p data-i18n="step2Text">The report is reviewed by the responsible team.</p>
+        </div>
+        <div class="step-card">
+            <span>03</span>
+            <h3 data-i18n="step3Title">Track Progress</h3>
+            <p data-i18n="step3Text">Check the complaint status and updates.</p>
+        </div>
+    </div>
+</section>
+
+<!-- REPORT FORM -->
+<section class="section report-section" id="report">
+    <div class="section-heading">
+        <span class="tag" data-i18n="reportTag">YOUR VOICE MATTERS</span>
+        <h2 data-i18n="reportTitle">Report a Civic Issue</h2>
+        <p data-i18n="reportText">Tell us about the problem in your area.</p>
+    </div>
+
+    <form id="issueForm">
+        <div class="form-group">
+            <label for="issueTitle" data-i18n="labelTitle">Issue Title</label>
+            <input type="text" id="issueTitle" required
+                   data-i18n-placeholder="placeholderTitle"
+                   placeholder="Enter issue title">
+        </div>
+
+        <div class="form-group">
+            <label for="issueCategory" data-i18n="labelCategory">Issue Category</label>
+            <select id="issueCategory" required>
+                <option value="" data-i18n="selectCategory">Select Category</option>
+                <option value="Women Safety">Women Safety</option>
+                <option value="Police & Security">Police & Security</option>
+                <option value="Cyber Crime">Cyber Crime</option>
+                <option value="Water & Sanitation">Water & Sanitation</option>
+                <option value="Roads & Transport">Roads & Transport</option>
+                <option value="Electricity">Electricity</option>
+                <option value="Street Lights">Street Lights</option>
+                <option value="Environment">Environment</option>
+                <option value="Other Issues">Other Issues</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="issueDescription" data-i18n="labelDescription">Description</label>
+            <textarea id="issueDescription" required
+                      data-i18n-placeholder="placeholderDescription"
+                      placeholder="Describe your problem"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="issueLocation" data-i18n="labelLocation">Location / Area</label>
+            <input type="text" id="issueLocation" required
+                   data-i18n-placeholder="placeholderLocation"
+                   placeholder="Enter your location">
+        </div>
+
+        <p class="privacy-note" data-i18n="privacyNote">
+            Please do not include sensitive personal information in your public complaint.
+        </p>
+
+        <button type="submit" class="primary-btn" data-i18n="submitReport">
+            Submit Report
+        </button>
+        <p id="successMessage" role="status" aria-live="polite"></p>
+    </form>
+</section>
+
+<!-- RECENT REPORTS -->
+<section class="section" id="issues">
+    <div class="section-heading">
+        <span class="tag" data-i18n="recentTag">COMMUNITY REPORTS</span>
+        <h2 data-i18n="recentTitle">Recent Reported Issues</h2>
+        <p data-i18n="recentText">Explore the issues submitted by your community.</p>
+    </div>
+    <div class="recent-issues" id="recentIssues">
+        <p data-i18n="noIssues">No reports submitted yet.</p>
+    </div>
+</section>
+
+<!-- COMPLAINT TRACKING -->
+<section class="section categories-section" id="tracking">
+    <div class="section-heading">
+        <span class="tag" data-i18n="trackingTag">TRACK YOUR COMPLAINT</span>
+        <h2 data-i18n="trackingTitle">Check Complaint Status</h2>
+        <p data-i18n="trackingText">Follow the progress of your submitted civic complaint.</p>
+    </div>
+
+    <div class="tracking-box">
+        <input type="text" id="trackingId"
+               data-i18n-placeholder="trackingPlaceholder"
+               placeholder="Enter your Complaint ID">
+        <button type="button" class="primary-btn" id="trackButton"
+                data-i18n="trackButton">Track Complaint</button>
+        <p id="trackingResult" role="status" aria-live="polite"></p>
+    </div>
+</section>
+
+<!-- COMMUNITY ISSUE HEATMAP -->
+<section class="section map-section" id="map">
+    <div class="section-heading">
+        <span class="tag" data-i18n="mapTag">EXPLORE YOUR CITY</span>
+        <h2 data-i18n="mapTitle">Community Issue Heat Map</h2>
+        <p data-i18n="mapText">Explore reported civic problems across different locations.</p>
+    </div>
+
+    <div class="map-panel">
+        <div class="map-panel-heading">
+            <div>
+                <h3 data-i18n="mapPanelTitle">Community Reports Overview</h3>
+                <p data-i18n="mapPanelText">Filter reports by their current status and category.</p>
+            </div>
+            <span class="map-icon">📍</span>
+        </div>
+
+        <div class="map-filters">
+            <select id="mapStatusFilter" aria-label="Filter by status">
+                <option value="All" data-i18n="filterAllStatus">All Issues</option>
+                <option value="Pending" data-i18n="statusPending">Pending</option>
+                <option value="In Progress" data-i18n="statusProgress">In Progress</option>
+                <option value="Resolved" data-i18n="statusResolved">Resolved</option>
+            </select>
+
+            <select id="mapCategoryFilter" aria-label="Filter by category">
+                <option value="All" data-i18n="filterAllCategories">All Categories</option>
+                <option value="Women Safety">Women Safety</option>
+                <option value="Police & Security">Police & Security</option>
+                <option value="Cyber Crime">Cyber Crime</option>
+                <option value="Water & Sanitation">Water & Sanitation</option>
+                <option value="Roads & Transport">Roads & Transport</option>
+                <option value="Electricity">Electricity</option>
+                <option value="Street Lights">Street Lights</option>
+                <option value="Environment">Environment</option>
+                <option value="Other Issues">Other Issues</option>
+            </select>
+        </div>
+
+        <div id="mapView" class="map-view">
+            <div class="map-placeholder">
+                <span>🗺️</span>
+                <h3 data-i18n="mapEmptyTitle">Your Community Report Map</h3>
+                <p data-i18n="mapEmptyText">Submitted reports will appear here.</p>
+            </div>
+        </div>
+
+        <div class="map-legend">
+            <span><i class="legend-dot pending-dot"></i><span data-i18n="statusPending">Pending</span></span>
+            <span><i class="legend-dot progress-dot"></i><span data-i18n="statusProgress">In Progress</span></span>
+            <span><i class="legend-dot resolved-dot"></i><span data-i18n="statusResolved">Resolved</span></span>
+        </div>
+    </div>
+</section>
+
+<!-- CIVICVOICE COMMUNITY -->
+<section class="section community-section" id="account">
+    <div class="community-panel">
+        <div class="community-icon">🤝</div>
+        <span class="tag" data-i18n="accountTag">YOUR CIVIC ACCOUNT</span>
+        <h2 data-i18n="accountTitle">Join the CivicVoice Community</h2>
+        <p data-i18n="accountText">Create an account to manage and follow your reports.</p>
+
+        <div class="account-actions">
+            <a href="login.html" class="primary-btn" data-i18n="navLogin">Login</a>
+            <a href="#signup" class="secondary-btn" data-i18n="createAccount">Create Account</a>
+        </div>
+
+        <div id="userSession" class="user-session" hidden>
+            <p id="welcomeUser"></p>
+            <button type="button" id="logoutButton" class="secondary-btn"
+                    data-i18n="logout">Logout</button>
+        </div>
+    </div>
+</section>
+
+<!-- LOGIN MOVED TO login.html -->
+
+<!-- SIGNUP -->
+<section class="section account-section signup-section" id="signup">
+    <div class="account-panel">
+        <div class="account-panel-icon">✨</div>
+        <div class="section-heading">
+            <span class="tag" data-i18n="signupTag">BECOME A MEMBER</span>
+            <h2 data-i18n="signupTitle">Create Your Account</h2>
+            <p data-i18n="signupText">Join CivicVoice and report community problems.</p>
+        </div>
+
+        <form id="userSignupForm" class="account-form">
+            <div class="form-group">
+                <label for="signupName" data-i18n="nameLabel">Full Name</label>
+                <input type="text" id="signupName" required autocomplete="name"
+                       data-i18n-placeholder="namePlaceholder"
+                       placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label for="signupEmail" data-i18n="emailLabel">Email Address</label>
+                <input type="email" id="signupEmail" required autocomplete="email"
+                       data-i18n-placeholder="emailPlaceholder"
+                       placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="signupPhone" data-i18n="phoneLabel">Phone Number</label>
+                <input type="tel" id="signupPhone" required autocomplete="tel"
+                       data-i18n-placeholder="phonePlaceholder"
+                       placeholder="Enter phone number">
+            </div>
+
+            <div class="form-group">
+                <label for="signupPassword" data-i18n="passwordLabel">Password</label>
+                <input type="password" id="signupPassword" required minlength="6"
+                       autocomplete="new-password"
+                       data-i18n-placeholder="createPasswordPlaceholder"
+                       placeholder="Create password">
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword" data-i18n="confirmPasswordLabel">Confirm Password</label>
+                <input type="password" id="confirmPassword" required minlength="6"
+                       autocomplete="new-password"
+                       data-i18n-placeholder="confirmPasswordPlaceholder"
+                       placeholder="Confirm password">
+            </div>
+
+            <button type="submit" class="primary-btn" data-i18n="createAccount">Create Account</button>
+            <p id="signupMessage" role="status" aria-live="polite"></p>
+            <p class="account-switch">
+                <span data-i18n="alreadyAccount">Already have an account?</span>
+                <a href="login.html" data-i18n="navLogin">Login</a>
+            </p>
+        </form>
+    </div>
+</section>
+
+<!-- ADMIN DASHBOARD -->
+<section class="section categories-section admin-section" id="admin">
+    <div class="section-heading">
+        <span class="tag" data-i18n="adminTag">ADMINISTRATION</span>
+        <h2 data-i18n="adminTitle">Admin Dashboard</h2>
+        <p data-i18n="adminText">Manage and monitor all submitted civic complaints.</p>
+    </div>
+
+    <div class="admin-stats">
+        <div class="stat-card">
+            <span>📋</span>
+            <h2 id="adminTotal">0</h2>
+            <p data-i18n="adminTotalLabel">Total Reports</p>
+        </div>
+        <div class="stat-card">
+            <span>⏳</span>
+            <h2 id="adminPending">0</h2>
+            <p data-i18n="statusPending">Pending</p>
+        </div>
+        <div class="stat-card">
+            <span>🔄</span>
+            <h2 id="adminProgress">0</h2>
+            <p data-i18n="statusProgress">In Progress</p>
+        </div>
+        <div class="stat-card">
+            <span>✅</span>
+            <h2 id="adminResolved">0</h2>
+            <p data-i18n="statusResolved">Resolved</p>
+        </div>
+    </div>
+
+    <div class="admin-table-container">
+        <div class="admin-table-heading">
+            <div>
+                <h3 data-i18n="manageComplaints">Manage Complaints</h3>
+                <p data-i18n="adminTableText">Review submitted reports and update their status.</p>
+            </div>
+            <span class="admin-table-icon">📊</span>
+        </div>
+
+        <div class="table-responsive">
+            <table id="adminReportsTable">
+                <thead>
+                    <tr>
+                        <th data-i18n="tableId">Complaint ID</th>
+                        <th data-i18n="tableTitle">Title</th>
+                        <th data-i18n="tableCategory">Category</th>
+                        <th data-i18n="tableLocation">Location</th>
+                        <th data-i18n="tableDate">Date</th>
+                        <th data-i18n="tableReporter">Reporter</th>
+                        <th data-i18n="tableEmail">Email</th>
+                        <th data-i18n="tablePhone">Phone</th>
+                        <th data-i18n="tableStatus">Status</th>
+                    </tr>
+                </thead>
+                <tbody id="adminReportsBody">
+                    <tr>
+                        <td colspan="9" data-i18n="noAdminReports">No reports available.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>Civic<span>Voice.</span></h2>
+    <p data-i18n="footerText">Report Civic Issues. Get Solutions.</p>
+
+    <div class="footer-links">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#categories" data-i18n="navCategories">Categories</a>
+        <a href="#report" data-i18n="navReport">Report an Issue</a>
+        <a href="#map" data-i18n="navMap">Heat Map</a>
+    </div>
+
+    <p data-i18n="copyright">© 2026 CivicVoice. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

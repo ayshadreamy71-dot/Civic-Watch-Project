@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123b5d">
+    <title>Login | CivicVoice</title>
+    <link rel="stylesheet" href="style2345.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="login-page">
+    <header class="navbar login-navbar">
+        <a href="index.html#home" class="logo">Civic<span>Voice.</span></a>
+        <div class="nav-actions">
+            <select id="languageSelect" aria-label="Select Language">
+                <option value="en">English</option>
+                <option value="ur">اردو</option>
+                <option value="pa">پنجابی</option>
+            </select>
+            <a href="index.html" class="back-home" data-i18n="navHome">Back to Home</a>
+        </div>
+    </header>
+
+    <main class="login-main">
+        <section class="account-section" id="login">
+            <div class="account-panel">
+                <div class="account-panel-icon">🔐</div>
+                <div class="section-heading">
+                    <span class="tag" data-i18n="loginTag">CIVICVOICE MEMBER PORTAL</span>
+                    <h2 data-i18n="welcomeBack">Welcome Back</h2>
+                    <p data-i18n="loginText">Login to your CivicVoice account.</p>
+                </div>
+
+                <form id="userLoginForm" class="account-form">
+                    <div class="form-group">
+                        <label for="loginEmail" data-i18n="email">Email Address</label>
+                        <input type="email" id="loginEmail" required autocomplete="email"
+                               placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword" data-i18n="password">Password</label>
+                        <input type="password" id="loginPassword" required autocomplete="current-password"
+                               placeholder="Enter your password">
+                    </div>
+                    <button type="submit" class="primary-btn" data-i18n="login">Login</button>
+                    <div class="demo-admin-note" style="margin-top:18px;padding:14px 16px;border:1px solid #d8e5ef;border-radius:12px;background:#f3f8fc;color:#23445d;font-size:14px;line-height:1.7;">
+                        <strong>Demo Admin Login</strong><br>
+                        Email: <strong>admin@civicvoice.com</strong><br>
+                        Password: <strong>Admin@123</strong><br>
+                        <small>Use these credentials to open the Admin Dashboard and update complaint statuses.</small>
+                    </div>
+                    <p id="loginMessage" role="status" aria-live="polite"></p>
+                    <p class="account-switch">
+                        <span data-i18n="noAccount">Don't have an account?</span>
+                        <a href="index.html#signup" data-i18n="createAccount">Create Account</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
